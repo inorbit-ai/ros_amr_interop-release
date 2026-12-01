@@ -2,10 +2,10 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>massrobotics_amr_sender</name>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
   <description>MassRobotics AMR Interop Sender</description>
   <maintainer email="support@inorbit.ai">InOrbit</maintainer>
-  <license>3-Clause BSD License</license>
+  <license file="LICENSE">BSD-3-Clause</license>
 
   <exec_depend>python3-websockets</exec_depend>
   <!-- kdl is used for processing Twist messages -->
