@@ -12,7 +12,7 @@ setup(
     packages=find_packages(),
     package_data={"": ["schema.json"]},
     include_package_data=True,
-    version="2.0.0",
+    version="2.0.1",
     data_files=[
         ("share/ament_index/resource_index/packages", ["resource/" + package_name]),
         (share_dir, ["package.xml"]),
@@ -29,7 +29,7 @@ setup(
     maintainer="InOrbit",
     maintainer_email="support@inorbit.ai",
     description="ROS2 node implementing a MassRobotics AMR Interoperability Sender",
-    license="3-Clause BSD License",
+    license="BSD-3-Clause",
     tests_require=["pytest"],
     entry_points={
         "console_scripts": [
