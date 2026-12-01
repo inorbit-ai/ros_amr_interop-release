@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <package format="3">
   <name>vda5050_msgs</name>
-  <version>2.0.0</version>
+  <version>2.0.1</version>
   <description>
     The vda5050_msgs package contains the datatypes (json objects) specified by the VDA
     "Arbeitskreis Schlüsseltechnologien" in their recommondation "VDA 5050 - Schnittstelle zur Kommunikation zwischen
@@ -13,7 +13,7 @@
   <maintainer email="jba@ipa.fhg.de">Jannik Abbenseth</maintainer>
 
 
-  <license>BSD</license>
+  <license file="LICENSE">BSD-3-Clause</license>
 
 
   <url type="website">https://www.vda.de/dam/vda/publications/2019/Logistik/VDA5050.pdf</url> -->
